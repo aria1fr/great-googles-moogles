@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tap Frenzy — Batman or Michael Jackson</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <section id="start-screen" class="screen">
+        <h1>Tap Frenzy</h1>
+        <p>Choose a character to start:</p>
+        <div class="choices">
+          <button id="choose-batman" class="choice">🦇 Play as Batman</button>
+          <button id="choose-mj" class="choice">🎤 Play as Michael Jackson</button>
+        </div>
+        <p class="hint">Click only the targets for points. Hazards will hurt your score/lives.</p>
+        <div class="instructions">
+          <h3>Instructions</h3>
+          <ul>
+            <li><strong>Batman</strong>: Tap bats (🦇) to score. Avoid bombs (💣), knives (🔪), spiders (🕷️) and axes (🪓).</li>
+            <li><strong>Michael Jackson</strong>: Tap music notes (🎵/🎶) to score. Avoid apples (🍎), pears (🍐), oranges (🍊) and grapes (�).</li>
+            <li>Each target = +1 point. Clicking a hazard loses a life and subtracts points.</li>
+            <li>Rounds last <strong>30 seconds</strong>. You have <strong>3 lives</strong>.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="game-screen" class="screen hidden">
+        <div class="hud">
+          <div>Character: <span id="player-name">-</span></div>
+          <div>Objective: <span id="objective">-</span></div>
+          <div>Score: <span id="score">0</span></div>
+          <div>Lives: <span id="lives">3</span></div>
+          <div>Time: <span id="time">30</span>s</div>
+          <div>Sound: <button id="mute" class="mute-btn">On</button></div>
+        </div>
+        <div id="play-area"></div>
+        <div class="controls">
+          <button id="quit">Quit</button>
+        </div>
+      </section>
+
+      <section id="end-screen" class="screen hidden">
+        <h2>Time's up!</h2>
+        <p>Your score: <strong id="final-score">0</strong></p>
+        <button id="play-again">Play again</button>
+        <button id="back-to-menu">Back to menu</button>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
